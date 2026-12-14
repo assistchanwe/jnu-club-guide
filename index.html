@@ -93,7 +93,7 @@ p{margin:0 0 12px}
 <style>
 /* inside pages */
 .steps{list-style:none;padding:0;margin:8px 0 0;counter-reset:s}
-.steps li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:12px;padding:12px 0;border-top:1.5px solid var(--ink)}
+.steps li{counter-increment:s;display:grid;grid-template-columns:36px 1fr;gap:12px;padding:8px 0;border-top:1.5px solid var(--ink)}
 .steps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;background:var(--blue);color:var(--on-blue);display:grid;place-items:center;font:400 16px var(--f-display)}
 .steps b{display:block;font-weight:600}
 .card{border:1.5px solid var(--ink);padding:12px 16px;margin:12px 0;background:var(--sheet)}
@@ -130,16 +130,16 @@ p{margin:0 0 12px}
 
 <style>
 /* club page */
-.club .hd{position:relative;height:168px;padding:24px 28px 0}
+.club .hd{position:relative;height:148px;padding:20px 28px 0}
 .club .hd .row{display:flex;justify-content:space-between;font-size:12px;font-weight:500;color:var(--on-blue-2)}
 .club .hd .row span:last-child{font-variant-numeric:tabular-nums}
-.club .hd h2{margin:16px 0 4px;font:400 32px/1.02 var(--f-display);letter-spacing:-.01em;max-width:340px}
+.club .hd h2{margin:12px 0 4px;font:400 32px/1.02 var(--f-display);letter-spacing:-.01em;max-width:340px}
 .club .hd .ko{font-size:15px}
 .club .kind{position:absolute;left:24px;bottom:-16px;transform:rotate(-2deg)}
-.club .bd{padding:32px 28px 0}
-.club .about{font-size:15px;line-height:1.5;margin-bottom:12px;min-height:44px}
+.club .bd{padding:28px 28px 0}
+.club .about{font-size:14.5px;line-height:1.45;margin-bottom:12px}
 .club dl{margin:0}
-.club dl div{display:grid;grid-template-columns:88px 1fr;gap:12px;padding:8px 0;border-top:1px solid var(--rule);font-size:13.5px;line-height:1.4}
+.club dl div{display:grid;grid-template-columns:84px 1fr;gap:12px;padding:4px 0;border-top:1px solid var(--rule);font-size:13px;line-height:1.4}
 .club dl div:first-child{border-top:1.5px solid var(--ink)}
 .club dt{font-weight:600;color:var(--blue-ink)}
 .club dd{margin:0}
@@ -223,32 +223,43 @@ const IG = {accent:'jnuaccent', bkdd:'bkdd_2026', crow:'crow_jnu', jpc:'jpc48th_
  deers:'jeju_deers_football', just:'jnu_just', on:'on_jnu', tap:'jnu_tap', wings:'wings_jnu', wind:'jnu_fc_wind', gibaek:'jnu_judo', jedaero:'jedaero_haza', carabeam:'cherubim_1994', horsemate:'jnu_horsemate',
  hra:'hra_official_', climate:'ecoaction_jeju', reals:'re_earth_2026', canary:'jucanary2025',
  ccc:'jnu_ccc', ivf:'jeju_ivf', rog:'rog._.ing', ubf:'jnu_ubf', buddhist:'jnu.buddha', catholic:'jeju.cat_univ',
- rcy:'rcy_jejunu', gojjigeula:'go_zzigla', akibi:'akibi.club', mob:'jnu__mo.ve', odong:'_jnu_odong'};
+ rcy:'rcy_jejunu', checkmate:'checkmate_jnu', gojjigeula:'go_zzigla', akibi:'akibi.club', mob:'jnu__mo.ve', odong:'_jnu_odong'};
 const FIX = {
- accent:{about:'Central band club of Jeju National University. Members play in groups and perform live at campus events.', join:'Recruiting all year. DM on Instagram.'},
- bkdd:{en:'BKDD (Black Diamond)', ko:'BKDD 블랙다이아몬드'},
- crow:{kind:'Dance', ok:1, about:'Central dance club. Practises in the mirror studio on the 2nd floor of the Student Union Building.', acts:['Dance practice','Stage performances']},
- jpc:{kind:'Photography', ok:1, about:'JNU photography club, now in its 48th generation.', acts:['Photo outings','Exhibitions'], join:'Application form linked in the Instagram bio.'},
- broadway:{ok:1, about:'Musical theatre club that stages regular performances.', acts:['Semester musical production']},
- calliope:{kind:'Piano', ok:1, about:'Piano club.'},
- talchum:{join:'Recruiting all year. DM on Instagram.'},
- teoullim:{kind:'Busking band', ok:1, about:'Busking band club.', acts:['Busking performances']},
- deers:{about:'American football team of Jeju National University. Also runs a flag football team.'},
- just:{kind:'Scuba diving', ok:1, about:'Scuba diving club.'},
- on:{ok:1, about:'Badminton club.'},
- wings:{kind:'Volleyball', ok:1, about:'Volleyball club.'},
- jedaero:{kind:'Women’s football', ok:1, about:'Women’s football (soccer) club.'},
- carabeam:{en:'Cherubim', kind:'Basketball', ok:1, about:'Central basketball club.'},
- hra:{about:'Academic society that works in yearly cohorts and teams.'},
- climate:{ok:1, about:'Jeju chapter of Climate Action for University Students, a student climate movement.'},
- reals:{en:'Reals (Re:Earth)'},
- rog:{about:'Faith community shared by JNU and Jeju Tourism College students.'},
- buddhist:{about:'Buddhist student community.'},
+ accent:{about:'Central band club, open to students of any university. Beginners get group and one-on-one lessons, and shared instruments wait in the club room.', acts:['Parts: vocals, guitar, bass, drums, keys','Freshman show and a regular concert','Summer MT'], where:'Student Union Building, basement', fee:'₩40,000', join:'Recruiting all year. Visit the club room or DM.'},
+ bkdd:{en:'BKDD (Black Diamond)', ko:'BKDD 블랙다이아몬드', kind:'Hip-hop', ok:1, about:'Central hip-hop club. Ends the year with a show alongside guest rappers.', acts:['Rap and hip-hop stages','Year-end show'], join:'Ask through the open chat linked in the Instagram bio.'},
+ crow:{kind:'Dance', ok:1, about:'Dance club for K-pop, street dance and choreography.', acts:['K-pop, street and choreography','Stage performances'], where:'Mirror studio, Student Union Building 2F'},
+ jpc:{kind:'Photography', ok:1, about:'Photography club, in its 48th generation in 2026. Shared cameras can be borrowed for club outings.', acts:['Regular photo outings','Campus photo contest'], join:'Application form linked in the Instagram bio.'},
+ broadway:{ok:1, about:'Musical theatre club. Its sixth regular production, Beyond the Light, was staged in fall 2026.', acts:['A musical production each semester']},
+ calliope:{kind:'Piano', ok:1, about:'Piano club with 24-hour piano access and lessons for members.', acts:['Piano lessons','Recitals in spring and fall'], where:'Student Union Building 4F, room 417', fee:'₩30,000 new, ₩25,000 returning', join:'Recruiting all year. Form linked in the Instagram bio.'},
+ talchum:{acts:['Mask dance practice','Campus shows and events','Social gatherings'], fee:'Free for new members in spring 2026', join:'Form linked in the Instagram bio. No experience needed.'},
+ teoullim:{kind:'Busking band', ok:1, about:'Busking band club. Holds a free regular concert, such as its Christmas show in December 2026.', acts:['Busking','Regular concerts']},
+ deers:{about:'Jeju’s only American football team, with a flag football team too. Every position and body size is welcome, and managers are recruited for HR, finance and PR.', meets:'Mon, Wed, Fri 18:30–20:30', where:'Main field, Ara Campus', join:'Google Form or DM on Instagram.'},
+ just:{kind:'Scuba diving', ok:1, about:'Scuba diving club, in its 46th generation in 2026. Also free diving, snorkeling and underwater photography.', acts:['Diving trips','MT and club events'], where:'Student Union Building, room 425'},
+ on:{ok:1, about:'Badminton club. ON stands for “Over the Net.” Every level is welcome.', acts:['Monthly team matches','Mini lessons','Festival booth, MT, sports day'], meets:'Fri 17:00–19:00, weekends 14:00–16:00', where:'Samsung Elementary School gym (club room: Student Union Building 4F, room 422)', fee:'₩35,000 per semester', join:'Google Form, first come first served. Bring a racket and indoor shoes.'},
+ tap:{about:'Game-focused tennis club with ranking matches. There are no lessons, so you should already be able to rally.', acts:['Ranking matches','Free games'], meets:'Weekends, plus weekday games among members', fee:'₩30,000 per semester', join:'Google Form during recruitment.'},
+ wings:{kind:'Volleyball', ok:1, about:'Volleyball club. Beginners are welcome.', meets:'Fri and Sun 18:00–22:00, Sun 09:00–13:00', where:'Sarabong Multipurpose Gym, Yeongpyeong Elementary School gym', fee:'₩30,000', join:'Google Form during recruitment, or the open chat.'},
+ wind:{about:'Central football club that plays local and national tournaments. Players are male students; managers can be anyone.', meets:'Mon, Wed, Fri', where:'JNU sports field', fee:'₩15,000 a month for players', join:'Message the open chat linked in the Instagram bio.'},
+ gibaek:{about:'Judo club, founded in 2024. Visitors can try throws at the club fair.', meets:'Mon 16:00–18:00, Fri 10:00–12:00, Sat 13:00–15:00', where:'JNU gym multipurpose room, Ara Judo Hall'},
+ jedaero:{kind:'Women’s football', ok:1, about:'Women’s football club since 2018. Trains regularly and plays national university tournaments. No experience needed.', acts:['Regular training','National tournaments'], meets:'Mon and Wed 18:00–20:00, Fri 10:00–12:00', join:'Open chat or DM on Instagram.'},
+ carabeam:{en:'Cherubim', kind:'Basketball', ok:1, about:'Central basketball club.', join:'Google Form linked in the Instagram bio.'},
+ horsemate:{ok:1, about:'Central horse riding club.'},
+ checkmate:{about:'Board game club. Rules can be shown at the table, so it is easy to join with little Korean.'},
+ hra:{kind:'Academic community', ok:1, about:'Academic community for young people in Jeju. A one-year program of classic reading, company projects, expert talks and a winter camp.', acts:['Classic reading','Company projects','Expert lectures, winter camp'], join:'Apply with the form in the Instagram bio.'},
+ climate:{kind:'Climate justice', ok:1, about:'Climate justice club. Jeju chapter of Climate Action for University Students.', acts:['Campus eco events'], where:'Student Union Building 3F, room 310'},
+ reals:{en:'Reals (Re:Earth)', about:'Environmental club. Members go plogging on the Olle trails and monitor Jeju’s beaches.', acts:['Olle trail plogging','Beach monitoring','Partner discounts for members'], join:'Recruiting all year. DM on Instagram.'},
+ canary:{kind:'Literature', ok:1, about:'Literature club.'},
+ butterfly:{about:'Thought to be the Jeju group of the Peace Butterfly Network, a national student club working on the Japanese military “comfort women” issue.'},
+ ccc:{where:'Student Union Building 4F, room 426', join:'Online form in the Instagram bio, or DM.'},
+ ivf:{meets:'Prayer Mon 08:00. Main meeting and small groups Thu 18:00', where:'Student Union Building, room 424', join:'Recruiting all year. DM on Instagram.'},
+ rog:{kind:'Christian', ok:1, about:'Christian club shared by JNU and Jeju Tourism College. Runs campus games and gatherings.'},
+ ubf:{where:'Student Union Building 4F, room 412'},
+ buddhist:{en:'Haeyeon Buddhist Students’ Association', ko:'불교학생회 해연', about:'Buddhist student association, founded in 1963. Dharma meetings, meditation and temple stays.', acts:['Dharma meetings','Meditation','Temple stays'], where:'Student Union Building, room 307-1'},
  catholic:{en:'Jeju Catholic Students’ Association', ko:'제주가톨릭대학생연합회 (제가대연)'},
- gojjigeula:{about:'Saemaul volunteer club. The name is Jeju dialect for “let’s go together.” Members volunteer at a dog shelter in Ara-dong.'},
- akibi:{flag:'Promoted Nov 2026. Division to check.'},
- mob:{en:'MO:VE', kind:'Dance', ok:1, about:'Dance club.', flag:'Promoted Nov 2026. Division to check.'},
- odong:{en:'O.D.O.N.G', kind:'Subculture', ok:1, about:'Subculture club.', flag:'Promoted Nov 2026. Division to check.'}
+ rcy:{about:'Red Cross Youth volunteer club, part of the Korean Red Cross.', join:'Sign-up link in the Instagram bio.'},
+ gojjigeula:{about:'Saemaul volunteer club. The name is Jeju dialect for “let’s go together.” Members volunteer at a dog shelter in Ara-dong.', acts:['Animal shelter volunteering','Environment campaigns'], join:'Form linked in the Instagram bio.'},
+ akibi:{kind:'Record keeping', ok:1, about:'A club about keeping records, started for fun and taken a little seriously.', flag:'Promoted Nov 2026. Division to check.'},
+ mob:{en:'MO:VE', kind:'Dance', ok:1, about:'Dance club. The name stands for “MOtive to moVE.”', acts:['Performances, such as a Student Union lobby show in December 2026'], flag:'Promoted Nov 2026. Division to check.'},
+ odong:{en:'O.D.O.N.G', kind:'Subculture', ok:1, about:'Central subculture club. The name stands for “Otaku Dreamers Of New Generation.”', flag:'Promoted Nov 2026. Division to check.'}
 };
 DIVS.forEach(d => d.clubs.forEach(c => { Object.assign(c, FIX[c.id] || {}); if (IG[c.id]) c.ig = IG[c.id]; }));
 
@@ -273,16 +284,16 @@ P.push({id:'cover', t:'Cover', cls:'cover grain', html:`
 P.push({id:'welcome', t:'Welcome', cls:'', html:`<div class="body">
  <h2 class="t">Make friends through clubs</h2>
  <p>Central clubs are open to every JNU student, whatever your major, year or nationality. Most club rooms are in the Student Union Building <span class="ko" lang="ko">(학생회관)</span>.</p>
- <div class="card"><h3>How to read this booklet</h3><p>Each page introduces one club: what it does, when and where it meets, which languages members use and how to join.</p></div>
- <div class="card"><h3>Six sections</h3><div class="divs">${DIVS.map(d => `<span>${d.en}</span>`).join('')}</div></div>
+ <div class="card"><h3>How to read this booklet</h3><p>Each page introduces one club: what it does, when and where it meets, what it costs and how to join.</p></div>
+ <div class="card"><h3>About language</h3><p>Most clubs run in Korean. When you message a club, ask whether members can help in English.</p></div>
 </div>${foot(2)}`});
 
 P.push({id:'join', t:'How to join', cls:'', html:`<div class="body">
- <h2 class="t">Four steps to your first meeting</h2>
+ <h2 class="t">Four steps to your first club</h2>
  <ol class="steps">
   <li><div><b>Pick two or three clubs</b>Browse the pages and note the ones you like.</div></li>
-  <li><div><b>Send a message</b>Most clubs answer fastest on Instagram. English is fine.</div></li>
-  <li><div><b>Visit the club room or the club fair</b>Clubs recruit mainly at the start of each semester.</div></li>
+  <li><div><b>Send a message</b>Most clubs answer fastest on Instagram.</div></li>
+  <li><div><b>Visit the club room or the club fair</b>Most clubs recruit at the start of each semester.</div></li>
   <li><div><b>Fill in the form and pay the fee</b>Some clubs charge a small fee each semester.</div></li>
  </ol>
 </div>${foot(3)}`});
@@ -317,7 +328,7 @@ DIVS.forEach((d, di) => {
   d.clubs.forEach((c, ci) => {
     const kind = c.kind ? esc(c.kind) + (!c.ok && DRAFT ? ' <span class="tbc">check</span>' : '') : (DRAFT ? 'Type <span class="tbc">to be added</span>' : '');
     const about = c.about ? esc(c.about) + (!c.ok && DRAFT ? ' <span class="tbc">check</span>' : '') : blank('Club introduction to be added.');
-    const acts = c.acts.length ? `<ul>${c.acts.map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : blank('To be added');
+    const acts = c.acts.length ? esc(c.acts.join('; ')) : blank('To be added');
     const row = (k, v) => `<div><dt>${k}</dt><dd>${v}</dd></div>`;
     P.push({id:c.id, t:c.en, cls:'club', html:`
      <div class="hd grain">
@@ -327,10 +338,9 @@ DIVS.forEach((d, di) => {
      </div>
      <div class="bd"><p class="about">${about}</p><dl>
       ${row('Activities', acts)}
-      ${row('Meets', blank('Day and time'))}
-      ${row('Where', blank('Club room'))}
-      ${row('Language', blank('Korean / English'))}
-      ${row('Fee', blank('Per semester'))}
+      ${row('Meets', c.meets ? esc(c.meets) : blank('Day and time'))}
+      ${row('Where', c.where ? esc(c.where) : blank('Club room'))}
+      ${row('Fee', c.fee ? esc(c.fee) : blank('Per semester'))}
       ${row('How to join', c.join ? esc(c.join) : c.ig ? 'DM on Instagram.' : blank('Form, DM or visit'))}
       ${row('Instagram', c.ig ? `<b>@${esc(c.ig)}</b>` : blank('@'))}
      </dl>${DRAFT && c.flag ? `<div class="flag">${esc(c.flag)}</div>` : ''}</div>
