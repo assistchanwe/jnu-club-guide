@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JNU Club Guide for International Students</title>
+<meta name="claude:search" content="A printed-style booklet of university student clubs for international students, shown as single pages on phones and as two-page spreads on wide screens. Readers flip pages with buttons, arrow keys or swipes, and jump from a contents spread. Cobalt blue covers and dividers with paper notes, push pins and halftone dots, and white inside pages with one club per page. Also called a club directory, club handbook or freshers' guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;700&family=Noto+Sans+KR:wght@500;700&family=Black+Han+Sans&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--desk:light-dark(#e7e9ef,#0d1220);--ui:light-dark(#141824,#eef1f8);--uis:light-dark(#5a6275,#a7b0c4);--blue:#1f4fd6;--sky:#1aa3f0;--paper:#fbfaf6;--ink:#141824;--s:1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--desk);color:var(--ui);font:16px/1.5 Inter,system-ui,sans-serif;overflow:hidden}
+.ko{font-family:"Noto Sans KR",sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+#bar{height:56px;display:flex;align-items:center;gap:8px;padding:0 12px}
+#bar .t{flex:1;font-weight:700;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bar button,#nav button{min-height:44px;padding:0 16px;border-radius:22px;border:1px solid light-dark(#cfd4df,#2a3247);background:light-dark(#fff,#182036);font-size:14px;font-weight:700}
+#mode[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+#shelf{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;height:calc(100svh - 120px);scrollbar-width:none;scroll-behavior:smooth}
+#shelf::-webkit-scrollbar{display:none}
+.sheet{flex:0 0 100%;scroll-snap-align:center;display:grid;place-items:center}
+.box{position:relative;width:calc(420px * var(--n) * var(--s));height:calc(594px * var(--s))}
+.spr{position:absolute;left:0;top:0;width:calc(420px * var(--n));height:594px;display:flex;transform:scale(var(--s));transform-origin:0 0;box-shadow:0 10px 30px rgba(10,20,50,.28);background:var(--paper)}
+.spr.solo-r{margin-left:0}
+.sheet[data-n="2"] .spr::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:36px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(0,0,0,.13) 48%,rgba(0,0,0,.2) 50%,rgba(0,0,0,.13) 52%,transparent);pointer-events:none}
+#nav{height:64px;display:flex;align-items:center;justify-content:center;gap:14px;padding:0 12px}
+#nav button{min-width:92px}
+#nav button:disabled{opacity:.3;cursor:default}
+#cnt{font-size:14px;color:var(--uis);font-variant-numeric:tabular-nums;min-width:84px;text-align:center}
+</style>
+<header id="bar"><span class="t" id="ttl">JNU Club Guide</span><button id="mode" type="button" aria-pressed="false">2-page view</button><button id="toc" type="button">Contents</button></header>
+<main id="shelf" aria-label="Booklet"></main>
+<nav id="nav"><button id="prev" type="button">Back</button><span id="cnt"></span><button id="next" type="button">Next</button></nav>
+
+<style>
+/* page base */
+.pg{position:relative;width:420px;height:594px;flex:none;overflow:hidden;background:var(--paper);color:var(--ink);font:14.5px/1.5 Inter,sans-serif}
+.grain{background-color:var(--blue);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .16 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");color:#fff}
+.tone{position:absolute;border-radius:50%;background:radial-gradient(circle,#0d1430 1.3px,transparent 1.6px) 0 0/7px 7px;opacity:.55;pointer-events:none}
+.tone.w{background-image:radial-gradient(circle,rgba(255,255,255,.9) 1.3px,transparent 1.6px)}
+.tear{position:absolute;background:#fff;color:var(--ink);clip-path:polygon(0 6%,4% 0,9% 5%,15% 1%,22% 6%,30% 0,37% 4%,45% 1%,53% 6%,61% 0,69% 5%,77% 1%,85% 6%,92% 1%,100% 5%,98% 50%,100% 95%,94% 100%,87% 95%,80% 100%,72% 96%,64% 100%,56% 95%,48% 100%,40% 96%,32% 100%,24% 95%,16% 100%,8% 96%,0 100%,2% 50%)}
+.tag{display:inline-block;background:#fff;color:var(--ink);font:700 12.5px Inter,sans-serif;padding:3px 9px;box-shadow:0 1px 0 rgba(0,0,0,.15)}
+.hand{font-family:Caveat,cursive;font-weight:700}
+.note{position:absolute;background:#fff6a8;color:var(--ink);padding:16px 10px 8px;font:700 15px/1.1 Inter,sans-serif;text-align:center;box-shadow:0 6px 12px rgba(0,0,0,.25)}
+.note::before{content:"";position:absolute;left:50%;top:-7px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff8a8a,#d61f1f 60%,#8a0c0c);box-shadow:0 3px 3px rgba(0,0,0,.35)}
+.wm{font-family:"Black Han Sans",sans-serif;font-size:22px;line-height:1}
+.foot{position:absolute;left:28px;right:28px;bottom:16px;display:flex;justify-content:space-between;align-items:center;font-size:11.5px;color:#6a7184}
+.foot .wm{font-size:15px;color:var(--blue)}
+.grain .foot{color:rgba(255,255,255,.8)}.grain .foot .wm{color:#fff}
+.body{padding:30px 28px 0}
+.kick{display:inline-block;font:700 12.5px Inter;color:#fff;background:var(--blue);padding:3px 9px;transform:rotate(-2deg);margin-bottom:12px}
+h2.t{font:400 30px/1.05 "Archivo Black",sans-serif;margin:0 0 12px;letter-spacing:-.01em}
+p{margin:0 0 10px}
+.blank{color:#9aa0ad;font-style:italic}
+.tbc{background:#fff0a8;color:#6b5200;font:700 11px Inter;padding:1px 6px;border-radius:3px;white-space:nowrap;font-style:normal}
+</style>
+
+<style>
+/* cover */
+.cover .tone.a{width:300px;height:300px;right:-110px;top:-60px}
+.cover .tone.b{width:180px;height:180px;left:-70px;bottom:70px}
+.cover .top{position:absolute;left:28px;right:28px;top:26px;display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:700}
+.cover .strip{left:-8px;width:400px;top:120px;padding:26px 34px 22px;transform:rotate(-3deg)}
+.cover h1{margin:0;font:400 54px/.92 "Archivo Black",sans-serif;letter-spacing:-.02em}
+.cover .strip .ko{font-size:14px;margin-top:8px;display:block;color:#3b4252}
+.cover .sub{position:absolute;left:30px;top:342px;width:250px;font-size:14.5px;line-height:1.4}
+.cover .count{position:absolute;left:28px;bottom:58px;font:400 88px/.85 "Archivo Black";}
+.cover .count small{display:block;font:700 14px Inter;margin-top:6px}
+.cover .hand.ready{position:absolute;right:30px;top:268px;font-size:30px;transform:rotate(-8deg)}
+</style>
+
+<style>
+/* welcome / join / phrases / contents */
+.steps{list-style:none;padding:0;margin:8px 0 0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;gap:12px;padding:10px 0;border-top:1.5px solid var(--ink)}
+.steps li::before{content:counter(s);width:34px;height:34px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:400 16px "Archivo Black"}
+.steps b{display:block}
+.card{border:1.5px solid var(--ink);padding:12px 14px;margin:10px 0;background:#fff}
+.card h3{font:700 15px Inter;margin:0 0 4px}
+.card p{margin:0}
+.divs{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.divs span{background:var(--blue);color:#fff;font-size:12.5px;font-weight:700;padding:3px 9px}
+.phr{display:grid;gap:9px;margin-top:6px}
+.phr div{background:#fff;border-left:5px solid var(--blue);padding:9px 12px;box-shadow:0 1px 0 #e3e1da}
+.phr .ko{font-size:17px;display:block;font-weight:700}
+.phr small{color:#5a6275;font-size:13px}
+.toc h3{font:700 13px Inter;margin:9px 0 2px;color:var(--blue)}
+.toc button{display:flex;width:100%;justify-content:space-between;gap:8px;border:0;border-bottom:1px dotted #b9bdc7;background:none;text-align:start;padding:1px 0;font-size:13px;line-height:1.3}
+.toc button:hover{color:var(--blue)}
+.toc .ko{color:#7a8090;font-size:12px;margin-inline-start:5px}
+.toc .no{font-variant-numeric:tabular-nums;color:#5a6275}
+</style>
+
+<style>
+/* division divider */
+.dv .tone{width:260px;height:260px;right:-90px;bottom:40px}
+.dv .lbl{position:absolute;left:28px;top:30px}
+.dv .big{position:absolute;left:24px;top:70px;font:400 150px/.8 "Archivo Black";color:rgba(255,255,255,.16)}
+.dv .col{position:absolute;left:0;top:170px;width:380px}
+.dv .strip{position:relative;left:-10px;padding:22px 34px 18px;transform:rotate(-2.5deg)}
+.dv .strip b{display:block;font:400 34px/1 "Archivo Black";letter-spacing:-.01em}
+.dv .strip .ko{font-size:14px;color:#3b4252}
+.dv .blurb{margin:18px 0 0 30px;width:190px;font-size:15px;line-height:1.4}
+  .dv .list{position:absolute;right:24px;top:262px;width:160px;transform:rotate(3deg);background:#fff;color:var(--ink);padding:20px 12px 8px;font-size:12.5px;line-height:20px;box-shadow:0 8px 16px rgba(0,0,0,.3);background-image:linear-gradient(transparent 19px,#d9e3ff 19px);background-size:100% 20px;background-position:0 20px}
+.dv .list::before{content:"";position:absolute;left:50%;top:-7px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ff8a8a,#d61f1f 60%,#8a0c0c)}
+</style>
+
+<style>
+/* club page */
+.club .hd{position:relative;height:168px;padding:24px 28px 0}
+.club .hd .row{display:flex;justify-content:space-between;font-size:12px;font-weight:700;opacity:.9}
+.club .hd h2{margin:16px 0 4px;font:400 30px/1.02 "Archivo Black",sans-serif;letter-spacing:-.01em;overflow-wrap:anywhere;max-width:330px}
+.club .hd .ko{font-size:14.5px;opacity:.95}
+.club .hd .tone{width:150px;height:150px;right:-50px;top:-40px}
+.club .kind{position:absolute;left:24px;bottom:-14px;transform:rotate(-2deg);font-size:13.5px;padding:5px 12px;border:1.5px solid var(--ink)}
+.club .bd{padding:30px 28px 0}
+.club .about{font-size:15px;line-height:1.5;margin-bottom:12px;min-height:44px}
+.club dl{margin:0}
+.club dl div{display:grid;grid-template-columns:86px 1fr;gap:10px;padding:7px 0;border-top:1px solid #dcdad3;font-size:13.5px;line-height:1.4}
+.club dl div:first-child{border-top:1.5px solid var(--ink)}
+.club dt{font-weight:700;color:var(--blue)}
+.club dd{margin:0}
+.club ul{margin:0;padding-inline-start:16px}
+.club .flag{margin-top:10px;font-size:12px;background:#fff0a8;color:#6b5200;padding:6px 9px}
+</style>
+
+<style>
+/* back cover */
+.back .tone{width:240px;height:240px;left:-80px;top:-60px}
+.back .in{position:absolute;left:30px;right:30px;top:150px}
+.back h2{font:400 36px/1 "Archivo Black";margin:0 0 14px}
+.back .tear{position:relative;padding:18px 22px;margin-top:18px;transform:rotate(-1.5deg)}
+.back .tear div{display:flex;justify-content:space-between;gap:10px;padding:4px 0;font-size:14px}
+.back .tear b{color:var(--blue)}
+.back .wm.big{position:absolute;right:30px;bottom:52px;font-size:54px}
+</style>
+
+<script>
+{
+const DRAFT = true; // false = hide "to be added" blanks and checks before posting
+
+const DIVS = [
+ {id:'arts', en:'Performing Arts', ko:'예술분과', blurb:'Bands, dance, theatre, music and Korean traditional performance.', clubs:[
+  {id:'accent', en:'ACCENT', ko:'액센트', kind:'Band', ok:1, about:'A campus band. Members play in groups and perform live at campus events.', acts:['Live performances','Club fair booth']},
+  {id:'bkdd', en:'BKDD', ko:'BKDD', kind:'Music · recording & arranging', ok:0, about:'Music club focused on recording and arranging.', acts:[]},
+  {id:'crow', en:'C.R.O.W', ko:'크로우', kind:'Dance performance', ok:0, about:'Dance performance club with a mirror studio on the 2nd floor of the Student Union Building.', acts:[]},
+  {id:'jpc', en:'JPC', ko:'JPC', kind:null, ok:0, about:null, acts:[]},
+  {id:'theatre', en:'Theatre Research Society', ko:'극예술연구회', kind:'Theatre', ok:0, about:'Theatre club that stages plays.', acts:[]},
+  {id:'broadway', en:'Broadway', ko:'브로드웨이', kind:'Musical theatre', ok:0, about:null, acts:[]},
+  {id:'calliope', en:'Calliope', ko:'칼리오페', kind:'Music · piano', ok:0, about:'Music club for piano and other instruments.', acts:[]},
+  {id:'talchum', en:'Talchum Society', ko:'탈춤연구회', kind:'Korean mask dance', ok:1, about:'Learn talchum, Korea’s traditional mask dance. Try on masks and play traditional instruments.', acts:['Mask dance practice','Traditional instruments','Performances']},
+  {id:'teoullim', en:'Teoullim', ko:'터울림', kind:'Pungmul · Korean percussion', ok:0, about:null, acts:[]}
+ ]},
+ {id:'sports', en:'Sports & Games', ko:'체육분과', blurb:'Team sports, racket sports, martial arts, riding and board games.', clubs:[
+  {id:'deers', en:'JEJU DEERS', ko:'제주 디어스', kind:'American football', ok:1, about:'American football team.', acts:['Team training','Games']},
+  {id:'just', en:'JUST', ko:'JUST', kind:null, ok:0, about:null, acts:[]},
+  {id:'on', en:'ON', ko:'ON', kind:'Badminton', ok:0, about:null, acts:[]},
+  {id:'tap', en:'T.A.P', ko:'T.A.P', kind:'Tennis', ok:1, about:'Central tennis club.', acts:['Tennis practice','Club fair mini games']},
+  {id:'wings', en:'WINGS', ko:'WINGS', kind:null, ok:0, about:null, acts:[]},
+  {id:'wind', en:'FC WIND', ko:'윈드', kind:'Football (soccer)', ok:1, about:'Football club.', acts:['Matches and training']},
+  {id:'gibaek', en:'Gibaek', ko:'기백', kind:'Judo', ok:1, about:'Judo club. Visitors can try throwing techniques at the club fair.', acts:['Judo training']},
+  {id:'sonaiz', en:'Sonaiz', ko:'소나이즈', kind:'Baseball', ok:1, about:'Baseball club.', acts:['Training and games']},
+  {id:'jedaero', en:'Jedaero', ko:'제대로', kind:null, ok:0, about:null, acts:[]},
+  {id:'checkmate', en:'Checkmate', ko:'체크메이트', kind:'Board games', ok:1, about:'Board game club. Rules can be shown at the table, so it is easy to join with little Korean.', acts:['Board game meetups']},
+  {id:'carabeam', en:'Carabeam', ko:'캐러빔', kind:'Basketball', ok:0, about:null, acts:[]},
+  {id:'tictac', en:'Tic-Tac', ko:'틱택', kind:'Table tennis', ok:0, about:null, acts:[]},
+  {id:'horsemate', en:'Horsemate', ko:'홀스메이트', kind:'Horse riding', ok:0, about:null, acts:[]}
+ ]},
+ {id:'academic', en:'Academic & Social Issues', ko:'학술분과', blurb:'Study groups, climate and environment, peace and human rights.', clubs:[
+  {id:'hra', en:'HRA', ko:'HRA', kind:'Academic society', ok:0, about:null, acts:[]},
+  {id:'climate', en:'Climate Action for University Students', ko:'대학생기후행동', kind:'Climate action', ok:0, about:null, acts:[]},
+  {id:'reals', en:'Reals', ko:'리얼스', kind:'Environment', ok:1, about:'Environmental club that runs upcycling activities, such as crafts made from leftover sock fabric.', acts:['Upcycling workshops']},
+  {id:'canary', en:'Canary in the Coal Mine', ko:'탄광의 카나리아', kind:null, ok:0, about:null, acts:[]},
+  {id:'butterfly', en:'Peace Butterfly', ko:'평화나비', kind:'Peace & human rights', ok:0, about:null, acts:[]}
+ ]},
+ {id:'faith', en:'Faith', ko:'종교분과', blurb:'Christian, Catholic and Buddhist student communities.', clubs:[
+  {id:'ccc', en:'CCC', ko:'한국대학생선교회', kind:'Christian', ok:1, about:'Korea Campus Crusade for Christ, a Christian student fellowship.', acts:[]},
+  {id:'ivf', en:'IVF', ko:'기독학생회', kind:'Christian', ok:1, about:'Inter-Varsity Fellowship, a Christian student community.', acts:[]},
+  {id:'rog', en:'R.O.G', ko:'R.O.G', kind:'Faith community', ok:0, about:null, acts:[]},
+  {id:'ubf', en:'UBF', ko:'UBF', kind:'Christian · Bible study', ok:1, about:'University Bible Fellowship, a Bible reading community.', acts:['Bible study']},
+  {id:'buddhist', en:'Buddhist Students’ Association', ko:'대학생불교연합회', kind:'Buddhist', ok:1, about:'Buddhist student community.', acts:[]},
+  {id:'catholic', en:'Catholic Students’ Association', ko:'제가대연', kind:'Catholic', ok:1, about:'Catholic student community.', acts:[]}
+ ]},
+ {id:'service', en:'Volunteer & Service', ko:'교양봉사분과', blurb:'Volunteering on campus and around Jeju.', clubs:[
+  {id:'hug', en:'HUG', ko:'HUG', kind:'Volunteering', ok:0, about:null, acts:[], flag:'Check status: the Federation demoted HUG in July 2026.'},
+  {id:'rcy', en:'RCY', ko:'RCY', kind:'Red Cross Youth', ok:1, about:'Red Cross Youth volunteer club.', acts:['Volunteer work']},
+  {id:'gojjigeula', en:'Gojjigeula', ko:'고찌글라', kind:'Community volunteering', ok:1, about:'The name is Jeju dialect for “let’s go together.” Members volunteer at a dog shelter in Ara-dong.', acts:['Animal shelter volunteering']},
+  {id:'dongryeo', en:'Dongryeohoe', ko:'동려회', kind:null, ok:0, about:null, acts:[]}
+ ]},
+ {id:'new', en:'New Central Clubs', ko:'신규 승격 동아리', blurb:'Promoted to central club status in November 2026.', clubs:[
+  {id:'akibi', en:'Akibi Club', ko:'아키비 클럽', kind:null, ok:0, about:null, acts:[], flag:'Promoted Nov 2026. Division and English name to check.'},
+  {id:'mob', en:'MOB', ko:'모브', kind:null, ok:0, about:null, acts:[], flag:'Promoted Nov 2026. Division and English name to check.'},
+  {id:'odong', en:'Odong', ko:'오동', kind:null, ok:0, about:null, acts:[], flag:'Promoted Nov 2026. Division and English name to check.'},
+  {id:'tophok', en:'Tophok', ko:'탑혹', kind:null, ok:0, about:null, acts:[], flag:'Promoted Nov 2026. Division and English name to check.'}
+ ]}
+];
+
+// ---- filled from each club's Instagram (Dec 2026) ----
+const IG = {accent:'jnuaccent', bkdd:'bkdd_2026', crow:'crow_jnu', jpc:'jpc48th_2026', broadway:'jnu_musical_broadway', calliope:'jnu_calliope', talchum:'jnu_talban_2026', teoullim:'jnu_teoullim',
+ deers:'jeju_deers_football', just:'jnu_just', on:'on_jnu', tap:'jnu_tap', wings:'wings_jnu', wind:'jnu_fc_wind', gibaek:'jnu_judo', jedaero:'jedaero_haza', carabeam:'cherubim_1994', horsemate:'jnu_horsemate',
+ hra:'hra_official_', climate:'ecoaction_jeju', reals:'re_earth_2026', canary:'jucanary2025',
+ ccc:'jnu_ccc', ivf:'jeju_ivf', rog:'rog._.ing', ubf:'jnu_ubf', buddhist:'jnu.buddha', catholic:'jeju.cat_univ',
+ rcy:'rcy_jejunu', gojjigeula:'go_zzigla', akibi:'akibi.club', mob:'jnu__mo.ve', odong:'_jnu_odong'};
+const FIX = {
+ accent:{about:'Central band club of Jeju National University. Members play in groups and perform live at campus events.', join:'Recruiting all year. Send a DM on Instagram.'},
+ bkdd:{en:'BKDD (Black Diamond)', ko:'BKDD 블랙다이아몬드'},
+ crow:{kind:'Dance', ok:1, about:'Central dance club. Practises in the mirror studio on the 2nd floor of the Student Union Building.', acts:['Dance practice','Stage performances']},
+ jpc:{kind:'Photography', ok:1, about:'JNU photography club, now in its 48th generation.', acts:['Photo outings','Exhibitions'], join:'Application form linked in the Instagram bio.'},
+ broadway:{ok:1, about:'Musical theatre club that stages regular performances.', acts:['Semester musical production']},
+ calliope:{kind:'Piano', ok:1, about:'Piano club.'},
+ talchum:{join:'Recruiting new members all year. Send a DM on Instagram.'},
+ teoullim:{kind:'Busking band', ok:1, about:'Busking band club.', acts:['Busking performances']},
+ deers:{about:'American football team of Jeju National University. Also runs a flag football team.'},
+ just:{kind:'Scuba diving', ok:1, about:'Scuba diving club.'},
+ on:{ok:1, about:'Badminton club.'},
+ wings:{kind:'Volleyball', ok:1, about:'Volleyball club.'},
+ jedaero:{kind:'Women’s football', ok:1, about:'Women’s football (soccer) club.'},
+ carabeam:{en:'Cherubim', kind:'Basketball', ok:1, about:'Central basketball club.'},
+ hra:{about:'Academic society that works in yearly cohorts and teams.'},
+ climate:{ok:1, about:'Jeju chapter of Climate Action for University Students, a student climate movement.'},
+ reals:{en:'Reals (Re:Earth)'},
+ rog:{about:'Faith community shared by JNU and Jeju Tourism College students.'},
+ buddhist:{about:'Buddhist student community.'},
+ catholic:{en:'Jeju Catholic Students’ Association', ko:'제주가톨릭대학생연합회 · 제가대연'},
+ gojjigeula:{about:'Saemaul volunteer club. The name is Jeju dialect for “let’s go together.” Members volunteer at a dog shelter in Ara-dong.'},
+ akibi:{flag:'Promoted Nov 2026. Division to check.'},
+ mob:{en:'MO:VE', kind:'Dance', ok:1, about:'Dance club.', flag:'Promoted Nov 2026. Division to check.'},
+ odong:{en:'O.D.O.N.G', kind:'Subculture', ok:1, about:'Subculture club.', flag:'Promoted Nov 2026. Division to check.'}
+};
+DIVS.forEach(d => d.clubs.forEach(c => { Object.assign(c, FIX[c.id] || {}); if (IG[c.id]) c.ig = IG[c.id]; }));
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const blank = t => DRAFT ? `<span class="blank">${t}</span>` : '';
+const TOTAL_CLUBS = DIVS.reduce((a, d) => a + d.clubs.length, 0);
+const foot = n => `<div class="foot"><span>JNU Club Guide · For international students</span><span>${n}</span><span class="wm">지금</span></div>`;
+
+// ---- assemble pages ----
+const P = [];
+P.push({id:'cover', t:'Cover', cls:'cover grain', html:`
+ <div class="tone w a"></div><div class="tone w b"></div>
+ <div class="top"><span class="wm" style="font-size:26px">지금</span><span class="tag" style="transform:rotate(3deg)">Now is ready</span></div>
+ <div class="tear strip"><h1>CLUB<br>GUIDE</h1><span class="ko">제주대학교 중앙동아리 안내 · English edition</span></div>
+ <div class="sub">Every central club at Jeju National University, one page each, for international students.</div>
+ <div class="note" style="right:26px;top:392px;width:96px;transform:rotate(6deg)">Arts</div>
+ <div class="note" style="right:128px;top:428px;width:92px;transform:rotate(-5deg);background:#cfe3ff">Sports</div>
+ <div class="note" style="right:36px;top:482px;width:110px;transform:rotate(-3deg);background:#fff">Volunteer</div>
+ <div class="count">${TOTAL_CLUBS}<small>clubs · 6 sections</small></div>
+ <div class="foot"><span>Jeju National University · 41st '지금' Federation of Student Clubs</span></div>`});
+
+P.push({id:'welcome', t:'Welcome', cls:'', html:`<div class="body">
+ <span class="kick">Welcome</span>
+ <h2 class="t">Make friends through clubs</h2>
+ <p>Central clubs are open to every JNU student, whatever your major, year or nationality. Most club rooms are in the Student Union Building <span class="ko">(학생회관)</span>.</p>
+ <div class="card"><h3>How to read this booklet</h3><p>Each page introduces one club: what it does, when and where it meets, which languages members use and how to join.</p></div>
+ <div class="card"><h3>Six sections</h3><div class="divs">${DIVS.map(d => `<span>${d.en}</span>`).join('')}</div></div>
+ <div class="card"><h3>Who made it</h3><p>The Federation of Student Clubs <span class="ko">(동아리연합회)</span> represents and supports every central club.</p></div>
+</div>${foot(2)}`});
+
+P.push({id:'join', t:'How to join', cls:'', html:`<div class="body">
+ <span class="kick">How to join</span>
+ <h2 class="t">Four steps to your first meeting</h2>
+ <ol class="steps">
+  <li><div><b>Pick two or three clubs</b>Browse the pages and note the ones you like.</div></li>
+  <li><div><b>Send a message</b>Most clubs answer fastest on Instagram. English is fine.</div></li>
+  <li><div><b>Visit the club room or the club fair</b>Clubs recruit mainly at the start of each semester.</div></li>
+  <li><div><b>Fill in the form and pay the fee</b>Some clubs charge a small fee each semester.</div></li>
+ </ol>
+</div>${foot(3)}`});
+
+const KOR = {id:'korean', t:'Korean you can use', cls:'', html:`<div class="body">
+ <span class="kick">Korean you can use</span>
+ <h2 class="t">Say hi at the club room</h2>
+ <div class="phr">
+  <div><span class="ko">안녕하세요! 동아리에 관심 있어요.</span><small>Hi! I’m interested in your club.</small></div>
+  <div><span class="ko">동아리에 가입하고 싶어요.</span><small>I’d like to join the club.</small></div>
+  <div><span class="ko">한국어를 잘 못해도 괜찮아요?</span><small>Is it okay if my Korean isn’t good?</small></div>
+  <div><span class="ko">언제, 어디서 모여요?</span><small>When and where do you meet?</small></div>
+  <div><span class="ko">회비가 있어요?</span><small>Is there a membership fee?</small></div>
+ </div>
+</div>${foot(6)}`};
+
+// page numbers: cover1 welcome2 join3 contents4-5 korean6, sections from 7
+let n = 7; const where = {};
+DIVS.forEach(d => { where[d.id] = n++; d.clubs.forEach(c => where[c.id] = n++); });
+const tocSec = d => `<h3>${d.en}</h3>` + d.clubs.map(c => `<button type="button" data-go="${c.id}"><span>${esc(c.en)}<span class="ko">${esc(c.ko)}</span></span><span class="no">${where[c.id]}</span></button>`).join('');
+P.push({id:'contents', t:'Contents', cls:'', html:`<div class="body toc"><span class="kick">Contents</span>${DIVS.slice(0,2).map(tocSec).join('')}</div>${foot(4)}`});
+P.push({id:'contents-2', t:'Contents', cls:'', html:`<div class="body toc" style="padding-top:22px">${DIVS.slice(2).map(tocSec).join('')}</div>${foot(5)}`});
+P.push(KOR);
+
+DIVS.forEach((d, di) => {
+  P.push({id:d.id, t:d.en, cls:'dv grain', html:`
+   <div class="tone w"></div>
+   <span class="tag lbl" style="transform:rotate(-3deg)">Section ${di+1}</span>
+   <div class="big">${di+1}</div>
+   <div class="col"><div class="tear strip"><b>${d.en}</b><span class="ko">${d.ko}</span></div>
+   <div class="blurb">${d.blurb}</div></div>
+   <div class="list" style="top:${d.clubs.length > 6 ? 262 : 330}px">${d.clubs.map(c => esc(c.en)).join('<br>')}</div>
+   ${foot(where[d.id])}`});
+  d.clubs.forEach((c, ci) => {
+    const kind = c.kind ? esc(c.kind) + (!c.ok && DRAFT ? ' <span class="tbc">check</span>' : '') : (DRAFT ? 'Type <span class="tbc">to be added</span>' : '');
+    const about = c.about ? esc(c.about) + (!c.ok && DRAFT ? ' <span class="tbc">check</span>' : '') : blank('Club introduction to be added.');
+    const acts = c.acts.length ? `<ul>${c.acts.map(a => `<li>${esc(a)}</li>`).join('')}</ul>` : blank('To be added');
+    const row = (k, v) => `<div><dt>${k}</dt><dd>${v}</dd></div>`;
+    P.push({id:c.id, t:c.en, cls:'club', html:`
+     <div class="hd grain"><div class="tone w"></div>
+      <div class="row"><span>${d.en}</span><span>${ci+1} / ${d.clubs.length}</span></div>
+      <h2>${esc(c.en)}</h2><div class="ko">${esc(c.ko)}</div>
+      ${kind ? `<span class="tag kind">${kind}</span>` : ''}
+     </div>
+     <div class="bd"><p class="about">${about}</p><dl>
+      ${row('Activities', acts)}
+      ${row('Meets', blank('Day and time'))}
+      ${row('Where', blank('Club room'))}
+      ${row('Language', blank('Korean / English'))}
+      ${row('Fee', blank('Per semester'))}
+      ${row('How to join', c.join ? esc(c.join) : c.ig ? 'Send a DM on Instagram.' : blank('Form, DM or visit'))}
+      ${row('Instagram', c.ig ? `<b>@${esc(c.ig)}</b>` : blank('@'))}
+     </dl>${DRAFT && c.flag ? `<div class="flag">${esc(c.flag)}</div>` : ''}</div>
+     ${foot(where[c.id])}`});
+  });
+});
+
+P.push({id:'questions', t:'Questions', cls:'back grain', html:`
+ <div class="tone w"></div>
+ <div class="in">
+  <span class="tag" style="transform:rotate(-3deg);margin-bottom:14px">Questions?</span>
+  <h2>We’re here to help you find your club</h2>
+  <p style="font-size:15px">Message the Federation of Student Clubs and we will connect you with any club in this booklet.</p>
+  <div class="tear">
+   <div><b>Instagram</b><span>@jnu_now</span></div>
+   <div><b>Links</b><span>linktr.ee/jnunow2026</span></div>
+   <div><b>Partnerships</b><span>@jnu_now_connections</span></div>
+  </div>
+ </div>
+ <div class="wm big">지금</div>
+ <div class="foot"><span>다락인의 많은 즐거움이 숨쉬는, 지금</span></div>`});
+// make the total even so the back cover sits alone on the left
+if (P.length % 2) P.splice(P.length-1, 0, {id:'notes', t:'Notes', cls:'', html:`<div class="body"><span class="kick">My clubs</span><h2 class="t">Clubs I want to visit</h2>${'<div style="border-bottom:1px solid #cfd3dc;height:36px"></div>'.repeat(10)}</div>${foot(P.length)}`});
+
+// ---- layout ----
+const shelf = document.getElementById('shelf');
+const ttl = document.getElementById('ttl'), cnt = document.getElementById('cnt');
+const prev = document.getElementById('prev'), next = document.getElementById('next'), modeBtn = document.getElementById('mode');
+const root = document.documentElement;
+let spread = null, sheets = [], cur = 0, userMode = null;
+const wide = () => innerWidth >= 700 && innerWidth > innerHeight * 1.05;
+
+const build = keepPage => {
+  spread = userMode ?? wide();
+  modeBtn.setAttribute('aria-pressed', spread);
+  modeBtn.textContent = '2-page view';
+  sheets = [];
+  if (spread) { sheets.push([0]); for (let i = 1; i < P.length; i += 2) sheets.push(P[i+1] ? [i, i+1] : [i]); }
+  else P.forEach((_, i) => sheets.push([i]));
+  shelf.innerHTML = sheets.map(s => `<div class="sheet" data-n="${s.length}" style="--n:${s.length}"><div class="box"><div class="spr">${s.map(i => `<section class="pg ${P[i].cls}" id="${P[i].id}">${P[i].html}</section>`).join('')}</div></div></div>`).join('');
+  fit();
+  const si = sheets.findIndex(s => s.includes(keepPage));
+  go(si < 0 ? 0 : si, false);
+};
+const fit = () => {
+  const w = shelf.clientWidth - 24, h = shelf.clientHeight - 24, k = spread ? 2 : 1;
+  root.style.setProperty('--s', Math.max(.2, Math.min(w / (420*k), h / 594)));
+};
+const show = i => {
+  cur = i; const s = sheets[i];
+  ttl.textContent = s.map(p => P[p].t).filter((v, j, a) => a.indexOf(v) === j).join(' · ');
+  cnt.textContent = s.length > 1 ? `${s[0]+1}–${s[1]+1} / ${P.length}` : `${s[0]+1} / ${P.length}`;
+  prev.disabled = i === 0; next.disabled = i === sheets.length - 1;
+};
+const go = (i, smooth = true) => {
+  i = Math.max(0, Math.min(sheets.length - 1, i));
+  if (Math.abs(i - cur) > 1) smooth = false;
+  shelf.scrollTo({left: i * shelf.clientWidth, behavior: smooth ? 'smooth' : 'instant'});
+  show(i);
+  try { history.replaceState(null, '', '#' + P[sheets[i][0]].id); } catch (e) {}
+};
+const goPage = id => { const p = P.findIndex(x => x.id === id); if (p >= 0) go(sheets.findIndex(s => s.includes(p))); };
+
+let st;
+shelf.addEventListener('scroll', () => { clearTimeout(st); st = setTimeout(() => {
+  const i = Math.round(shelf.scrollLeft / shelf.clientWidth);
+  if (i !== cur) { show(i); try { history.replaceState(null, '', '#' + P[sheets[i][0]].id); } catch (e) {} }
+}, 80); });
+prev.onclick = () => go(cur - 1);
+next.onclick = () => go(cur + 1);
+document.getElementById('toc').onclick = () => goPage('contents');
+modeBtn.onclick = () => { userMode = !spread; build(sheets[cur][0]); };
+shelf.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) goPage(b.dataset.go); });
+addEventListener('keydown', e => { if (e.key === 'ArrowRight') go(cur + 1); if (e.key === 'ArrowLeft') go(cur - 1); });
+let rt;
+addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => {
+  const keep = sheets[cur][0];
+  if (userMode === null && wide() !== spread) build(keep); else { fit(); shelf.scrollTo({left: cur * shelf.clientWidth, behavior: 'instant'}); }
+}, 120); });
+addEventListener('hashchange', () => goPage(location.hash.slice(1)));
+
+const start = P.findIndex(x => x.id === location.hash.slice(1));
+build(start > 0 ? start : 0);
+}
+</script>
+</body>
+</html>
