@@ -103,9 +103,11 @@ p{margin:0 0 12px}
 .divs{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .divs span{background:var(--blue);color:var(--on-blue);font-size:13px;font-weight:600;padding:4px 8px}
 .phr{display:grid;gap:8px;margin-top:8px}
-.phr div{background:var(--sheet);border:1px solid var(--rule);padding:8px 12px}
+.phr div{background:var(--sheet);border:1px solid var(--rule);padding:4px 12px;line-height:1.35}
 .phr .ko{font-size:17px;display:block;font-weight:700}
 .phr small{color:var(--ink-3);font-size:13px}
+.phr small{display:block}
+.phr .rom{display:block;font-size:12px;font-style:italic;color:var(--ink-3);margin-top:2px}
 .toc h3{font:600 13px var(--f-body);margin:8px 0 0;color:var(--blue-ink)}
 .toc button{display:flex;width:100%;justify-content:space-between;gap:8px;border:0;border-bottom:1px dotted var(--rule-2);background:none;text-align:start;padding:0;font-size:13px;line-height:19px}
 .toc button:hover{color:var(--blue-ink)}
@@ -303,11 +305,11 @@ P.push({id:'join', t:'How to join', cls:'', html:`<div class="body">
 const KOR = {id:'korean', t:'Korean you can use', cls:'', html:`<div class="body">
  <h2 class="t">Say hi at the club room</h2>
  <div class="phr">
-  <div><span class="ko" lang="ko">안녕하세요! 동아리에 관심 있어요.</span><small>Hi! I’m interested in your club.</small></div>
-  <div><span class="ko" lang="ko">동아리에 가입하고 싶어요.</span><small>I’d like to join the club.</small></div>
-  <div><span class="ko" lang="ko">한국어를 잘 못해도 괜찮아요?</span><small>Is it okay if my Korean isn’t good?</small></div>
-  <div><span class="ko" lang="ko">언제, 어디서 모여요?</span><small>When and where do you meet?</small></div>
-  <div><span class="ko" lang="ko">회비가 있어요?</span><small>Is there a membership fee?</small></div>
+  <div><span class="ko" lang="ko">안녕하세요! 동아리에 관심 있어요.</span><small>Hi! I’m interested in your club.</small><span class="rom">Annyeonghaseyo! Dongarie gwansim isseoyo.</span></div>
+  <div><span class="ko" lang="ko">동아리에 가입하고 싶어요.</span><small>I’d like to join the club.</small><span class="rom">Dongarie gaipago sipeoyo.</span></div>
+  <div><span class="ko" lang="ko">한국어를 잘 못해도 괜찮아요?</span><small>Is it okay if my Korean isn’t good?</small><span class="rom">Hangugeoreul jal motaedo gwaenchanayo?</span></div>
+  <div><span class="ko" lang="ko">언제, 어디서 모여요?</span><small>When and where do you meet?</small><span class="rom">Eonje, eodiseo moyeoyo?</span></div>
+  <div><span class="ko" lang="ko">회비가 있어요?</span><small>Is there a membership fee?</small><span class="rom">Hoebiga isseoyo?</span></div>
  </div>
 </div>${foot(6)}`};
 
